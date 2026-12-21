@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="48%" r="60%">
+      <stop offset="0%" stop-color="#7317cf" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#1a1a2e" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0a0a0f" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="padGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#26263d"/>
+      <stop offset="100%" stop-color="#131320"/>
+    </linearGradient>
+    <filter id="neon" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bgGlow)"/>
+  <!-- Subtle monitor glow in background -->
+  <rect x="90" y="34" width="220" height="118" rx="10" fill="#0d0d16" stroke="#7317cf" stroke-opacity="0.5" stroke-width="2"/>
+  <path d="M110 112 L150 78 L185 100 L230 62 L290 95" stroke="#38bdf8" stroke-width="2.5" stroke-opacity="0.65" fill="none" filter="url(#neon)"/>
+  <rect x="180" y="152" width="40" height="14" fill="#181828"/>
+  <rect x="155" y="166" width="90" height="6" rx="3" fill="#2a2a42"/>
+  <!-- Gamepad -->
+  <g filter="url(#neon)">
+    <path d="M128 158 C108 158 92 174 86 202 C82 222 86 244 102 248 C116 252 128 232 140 218 H260 C272 232 284 252 298 248 C314 244 318 222 314 202 C308 174 292 158 272 158 C258 158 246 164 236 168 H164 C154 164 142 158 128 158 Z" fill="url(#padGrad)" stroke="#a855f7" stroke-width="3"/>
+  </g>
+  <!-- D-pad -->
+  <rect x="128" y="180" width="12" height="32" rx="3" fill="#a855f7"/>
+  <rect x="118" y="190" width="32" height="12" rx="3" fill="#a855f7"/>
+  <!-- Action buttons -->
+  <circle cx="266" cy="183" r="6" fill="#38bdf8"/>
+  <circle cx="280" cy="196" r="6" fill="#a855f7"/>
+  <circle cx="252" cy="196" r="6" fill="#ec4899"/>
+  <circle cx="266" cy="209" r="6" fill="#22c55e"/>
+  <!-- Analog sticks -->
+  <circle cx="170" cy="208" r="11" fill="#0f0f1a" stroke="#38bdf8" stroke-width="2.5"/>
+  <circle cx="230" cy="208" r="11" fill="#0f0f1a" stroke="#a855f7" stroke-width="2.5"/>
+  <!-- Center LED -->
+  <rect x="192" y="176" width="16" height="5" rx="2.5" fill="#38bdf8" filter="url(#neon)"/>
+</svg>
